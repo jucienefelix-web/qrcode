@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Informações da Esterilização</title>
+
+  <style>
+
+    body{
+      margin:0;
+      padding:0;
+      font-family: Arial, sans-serif;
+      background:#1f63a7;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      min-height:100vh;
+    }
+
+    .card{
+      width:90%;
+      max-width:700px;
+      background:white;
+      border-radius:20px;
+      padding:35px;
+      box-shadow:0 0 20px rgba(0,0,0,0.1);
+    }
+
+    h1{
+      text-align:center;
+      color:#0b4f7a;
+      margin-bottom:10px;
+    }
+
+    .subtitle{
+      text-align:center;
+      color:gray;
+      margin-bottom:30px;
+    }
+
+    .status{
+      background:#d4edda;
+      color:#155724;
+      padding:12px;
+      border-radius:10px;
+      text-align:center;
+      font-weight:bold;
+      margin-bottom:30px;
+      font-size:18px;
+    }
+
+    .info{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:20px;
+    }
+
+    .box{
+      background:#eef5fb;
+      padding:18px;
+      border-radius:12px;
+    }
+
+    .title{
+      font-weight:bold;
+      color:#0b4f7a;
+      margin-bottom:8px;
+    }
+
+    .value{
+      color:#333;
+      font-size:16px;
+    }
+
+    .footer{
+      margin-top:30px;
+      background:#f7f7f7;
+      padding:20px;
+      border-radius:12px;
+      text-align:center;
+      color:#666;
+      font-size:14px;
+    }
+
+    @media(max-width:700px){
+      .info{
+        grid-template-columns:1fr;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+
+    <h1>Sistema de Esterilização</h1>
+
+    <p class="subtitle">
+      Rastreamento do processo de esterilização hospitalar
+    </p>
+
+    <div class="status">
+      ✔ KIT ESTERILIZADO COM SUCESSO
+    </div>
+
+    <div class="info">
+
+      <div class="box">
+        <div class="title">Nome do Kit</div>
+        <div class="value">Kit Cirurgico Básico</div>
+      </div>
+
+      <div class="box">
+        <div class="title">ID da Bandeja</div>
+        <div class="value">BDJ-024</div>
+      </div>
+
+      <div class="box">
+        <div class="title">Responsável</div>
+        <div class="value">Laís Almeida</div>
+      </div>
+
+      <div class="box">
+        <div class="title">Autoclave Utilizada</div>
+        <div class="value">Autoclave 02</div>
+      </div>
+
+      <div class="box">
+        <div class="title">Quantidade de Instrumentos</div>
+        <div class="value">12 instrumentos</div>
+      </div>
+
+      <div class="box">
+        <div class="title">Peso Verificado</div>
+        <div class="value">452 g</div>
+      </div>
+
+      <div class="box">
+        <div class="title">Data da Esterilização</div>
+        <div class="value">10/06/2026</div>
+      </div>
+
+      <div class="box">
+        <div class="title">Validade da Esterilização</div>
+        <div class="value">17/06/2026</div>
+      </div>
+
+    </div>
+
+    <div class="footer">
+      QR Code validado pelo sistema hospitalar de rastreabilidade.
+      Todos os instrumentos foram identificados e conferidos automaticamente.
+    </div>
+
+  </div>
+
+</body>
+</html>
